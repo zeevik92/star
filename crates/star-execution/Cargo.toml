@@ -1,0 +1,16 @@
+[package]
+name = "star-execution"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+star-types.workspace = true
+star-state.workspace = true
+star-crypto.workspace = true
+borsh.workspace = true
+thiserror.workspace = true
+
+[dev-dependencies]
+tempfile = "3"
+star-storage.workspace = true
