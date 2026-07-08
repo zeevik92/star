@@ -1,0 +1,12 @@
+[package]
+name = "star-storage"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+rocksdb.workspace = true
+thiserror.workspace = true
+
+[dev-dependencies]
+tempfile = "3"
